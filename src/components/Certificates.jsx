@@ -2,6 +2,30 @@ import './Certificates.css'
 
 const certificates = [
   {
+    img: '/certificate/optimized/UI UX.jpeg',
+    full: '/certificate/optimized/UI UX.jpeg',
+    title: 'IntelliUX: AI in UI/UX Design Workshop',
+    issuer: 'University of the Immaculate Conception – College of Computer Studies',
+    date: 'February 18, 2026',
+    description: 'Certificate of Participation for exploring the integration of artificial intelligence in user interface and user experience design.',
+  },
+  {
+    img: '/certificate/optimized/ORBIT.png',
+    full: '/certificate/optimized/ORBIT.png',
+    title: 'ORBIT System Development',
+    issuer: 'University of the Immaculate Conception – College of Computer Studies',
+    date: 'February 4, 2026',
+    description: 'Certificate of Appreciation recognizing contributions to the design and implementation of ORBIT (Integrated Library Facility Management System) for UIC Library – LRSC.',
+  },
+  {
+    img: '/certificate/optimized/GDG_INFO SESSION.jpeg',
+    full: '/certificate/optimized/GDG_INFO SESSION.jpeg',
+    title: 'Info Session 2026',
+    issuer: 'Google Developer Groups on Campus – University of the Immaculate Conception',
+    date: 'August 26, 2026',
+    description: 'Certificate of Appreciation for active participation in Info Session 2026 at the University of the Immaculate Conception.',
+  },
+  {
     img: '/certificate/optimized/psits_esports-technical-derictor.jpg',
     full: '/certificate/PSITS_ESPORTS TECHNICAL DERICTOR.png',
     title: 'PSITS Festival of Talents 2025',

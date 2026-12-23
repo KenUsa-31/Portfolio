@@ -143,6 +143,47 @@ function App() {
   }, [])
 
   useEffect(() => {
+    const shell = document.querySelector('.portfolio-terminal')
+    const stage = document.querySelector('.section-stage')
+    if (!shell || !stage || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+    let frame = 0
+    let pointerX = 0
+    let pointerY = 0
+    const paintScene = () => {
+      frame = 0
+      shell.style.setProperty('--scene-pointer-x', `${pointerX}px`)
+      shell.style.setProperty('--scene-pointer-y', `${pointerY}px`)
+      shell.style.setProperty('--scene-rotate-x', `${pointerY * -0.012}deg`)
+      shell.style.setProperty('--scene-rotate-y', `${pointerX * 0.012}deg`)
+      shell.style.setProperty('--scene-scroll', `${stage.scrollTop * -0.035}px`)
+    }
+    const queuePaint = () => {
+      if (!frame) frame = window.requestAnimationFrame(paintScene)
+    }
+    const handlePointerMove = event => {
+      pointerX = (event.clientX / window.innerWidth - 0.5) * 64
+      pointerY = (event.clientY / window.innerHeight - 0.5) * 48
+      queuePaint()
+    }
+    const resetPointer = () => {
+      pointerX = 0
+      pointerY = 0
+      queuePaint()
+    }
+
+    window.addEventListener('pointermove', handlePointerMove, { passive: true })
+    window.addEventListener('blur', resetPointer)
+    stage.addEventListener('scroll', queuePaint, { passive: true })
+    return () => {
+      window.removeEventListener('pointermove', handlePointerMove)
+      window.removeEventListener('blur', resetPointer)
+      stage.removeEventListener('scroll', queuePaint)
+      if (frame) window.cancelAnimationFrame(frame)
+    }
+  }, [loading])
+
+  useEffect(() => {
     if (previousSectionRef.current === activeSection) return
     previousSectionRef.current = activeSection
 

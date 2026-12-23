@@ -112,7 +112,7 @@ export default function Hero() {
           </div>
 
           <div className="home-social" aria-label="Social profiles">
-            <a href="https://github.com/eclipse31-dev" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <a href="https://github.com/KenUsa-31" target="_blank" rel="noreferrer" aria-label="GitHub">
               <i className="fa-brands fa-github" /><span>GitHub</span>
             </a>
             <a href="https://www.linkedin.com/in/ken-d-usa-9a4561327/" target="_blank" rel="noreferrer" aria-label="LinkedIn">

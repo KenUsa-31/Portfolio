@@ -6,7 +6,7 @@ const EMAIL = 'kusa_230000002006@uic.edu.ph'
 const socials = [
   ['fa-facebook',  'https://www.facebook.com/kenandrei.duran',        'Facebook'],
   ['fa-linkedin',  'https://www.linkedin.com/in/ken-d-usa-9a4561327/', 'LinkedIn'],
-  ['fa-github',    'https://github.com/eclipse31-dev',                 'GitHub'],
+  ['fa-github',    'https://github.com/KenUsa-31',                     'GitHub'],
   ['fa-instagram', 'https://www.instagram.com/si_kenusa/',             'Instagram'],
 ]
 
